@@ -1,0 +1,12 @@
+courriel_id,responsable,priorite,echeance,statut
+M001,communication,haute,2027-01-14,a_faire
+M002,administration,moyenne,2027-01-30,a_faire
+M003,direction,basse,,a_faire
+M004,direction,haute,,a_faire
+M005,direction,moyenne,2027-02-15,a_faire
+M007,administration,basse,2027-03-03,a_faire
+M008,programmation,basse,,a_faire
+M009,accueil,basse,2027-01-21,a_faire
+M010,accueil,basse,,a_faire
+M011,administration,basse,2027-01-31,a_faire
+M012,communication,basse,2027-01-21,a_faire

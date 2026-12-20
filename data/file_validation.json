@@ -1,0 +1,77 @@
+{
+  "M001": {
+    "courriel_id": "M001",
+    "reponse_suggeree": "Bonjour, merci pour votre demande. Nous vous confirmons un créneau d'interview et revenons vers vous aujourd'hui avec deux propositions d'horaires.",
+    "statut": "prete",
+    "envoye": false,
+    "valide_par": "Hélène Roux (démo)"
+  },
+  "M002": {
+    "courriel_id": "M002",
+    "reponse_suggeree": "Bonjour, nous avons bien reçu la facture mentionnée. Elle est transmise au service comptable pour règlement à l'échéance indiquée.",
+    "statut": "en_attente",
+    "envoye": false
+  },
+  "M003": {
+    "courriel_id": "M003",
+    "reponse_suggeree": "Bonjour, merci pour votre candidature. Elle est transmise à la direction ; nous revenons vers vous si votre profil correspond à un besoin en cours.",
+    "statut": "en_attente",
+    "envoye": false
+  },
+  "M004": {
+    "courriel_id": "M004",
+    "reponse_suggeree": "Bonjour, nous sommes désolés de cette situation. Votre demande de remboursement est transmise à la direction, qui vous répondra personnellement.",
+    "statut": "prete",
+    "envoye": false,
+    "valide_par": "Hélène Roux (démo)"
+  },
+  "M005": {
+    "courriel_id": "M005",
+    "reponse_suggeree": "Bonjour, merci pour la transmission de cet appel à projets. Il est inscrit à notre registre des échéances pour instruction.",
+    "statut": "en_attente",
+    "envoye": false
+  },
+  "M006": {
+    "courriel_id": "M006",
+    "reponse_suggeree": "",
+    "statut": "en_attente",
+    "envoye": false
+  },
+  "M007": {
+    "courriel_id": "M007",
+    "reponse_suggeree": "Bonjour, merci pour votre devis. Nous l'étudions et revenons vers vous avant sa date de validité.",
+    "statut": "en_attente",
+    "envoye": false
+  },
+  "M008": {
+    "courriel_id": "M008",
+    "reponse_suggeree": "Bonjour, merci pour cette proposition. Elle est transmise à l'équipe de programmation, qui vous proposera un temps d'échange.",
+    "statut": "en_attente",
+    "envoye": false
+  },
+  "M009": {
+    "courriel_id": "M009",
+    "reponse_suggeree": "Bonjour, votre réservation est bien notée. L'équipe d'accueil vous confirme les modalités pratiques.",
+    "statut": "en_attente",
+    "envoye": false
+  },
+  "M010": {
+    "courriel_id": "M010",
+    "reponse_suggeree": "Bonjour, merci pour votre message. Vous trouverez la réponse à votre question ci-dessous ; l'équipe d'accueil reste à votre disposition.",
+    "statut": "refusee",
+    "envoye": false,
+    "valide_par": "Hélène Roux (démo)"
+  },
+  "M011": {
+    "courriel_id": "M011",
+    "reponse_suggeree": "Bonjour, merci pour votre devis. Nous l'étudions et revenons vers vous avant sa date de validité.",
+    "statut": "en_attente",
+    "envoye": false
+  },
+  "M012": {
+    "courriel_id": "M012",
+    "reponse_suggeree": "Bonjour, merci pour votre demande. Nous vous confirmons un créneau d'interview et revenons vers vous aujourd'hui avec deux propositions d'horaires.",
+    "statut": "en_attente",
+    "envoye": false
+  }
+}

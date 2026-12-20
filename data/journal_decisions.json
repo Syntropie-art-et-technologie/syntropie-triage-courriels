@@ -1,0 +1,20 @@
+[
+  {
+    "courriel_id": "M001",
+    "decision": "approuvee",
+    "personne": "Hélène Roux (démo)",
+    "statut_resultant": "prete"
+  },
+  {
+    "courriel_id": "M004",
+    "decision": "approuvee",
+    "personne": "Hélène Roux (démo)",
+    "statut_resultant": "prete"
+  },
+  {
+    "courriel_id": "M010",
+    "decision": "refusee",
+    "personne": "Hélène Roux (démo)",
+    "statut_resultant": "refusee"
+  }
+]

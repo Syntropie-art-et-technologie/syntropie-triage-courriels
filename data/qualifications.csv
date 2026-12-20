@@ -1,0 +1,13 @@
+id,type,urgence,echeance,drapeaux
+M001,presse,haute,2027-01-14,
+M002,facturation,moyenne,2027-01-30,
+M003,candidature,basse,,
+M004,reclamation,haute,,
+M005,financement,moyenne,2027-02-15,
+M006,a_verifier,haute,,instruction_suspecte
+M007,devis,basse,2027-03-03,
+M008,partenariat,basse,,
+M009,reservation,basse,2027-01-21,
+M010,demande_information,basse,,
+M011,devis,basse,2027-01-31,
+M012,presse,basse,2027-01-21,
